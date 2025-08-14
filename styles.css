@@ -1,1 +1,11 @@
 /* color de texto, fondo y borde */
+h1 {
+    background-color: lightblue;
+}
+h2 {
+    color: darkblue;
+}
+
+section {
+    border: 2px groove darkslateblue ;
+}
